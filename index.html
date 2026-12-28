@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pakistan Super League</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #071b16;
+    color: white;
+}
+
+header {
+    background: #006b45;
+    padding: 22px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    color: white;
+}
+
+nav {
+    background: #042d22;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 15px;
+    background: linear-gradient(135deg, #006b45, #001b15);
+}
+
+.hero h2 {
+    font-size: 38px;
+    color: #ffd700;
+}
+
+.hero p {
+    margin: 20px;
+    font-size: 18px;
+}
+
+button {
+    background: #ffd700;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+section {
+    padding: 35px 20px;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 25px;
+    color: #ffd700;
+}
+
+.teams {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+}
+
+.team {
+    background: #104b38;
+    padding: 25px 10px;
+    border-radius: 12px;
+    font-size: 18px;
+}
+
+.team span {
+    display: block;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #104b38;
+}
+
+th, td {
+    padding: 13px 5px;
+    border: 1px solid #ffffff44;
+}
+
+th {
+    background: #006b45;
+}
+
+.match {
+    background: #104b38;
+    margin: 12px auto;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 500px;
+}
+
+footer {
+    background: #042d22;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🏏 PAKISTAN SUPER LEAGUE</h1>
+    <p>HBL PSL Cricket Championship</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#teams">Teams</a>
+    <a href="#matches">Matches</a>
+    <a href="#points">Points Table</a>
+</nav>
+
+<div class="hero" id="home">
+    <h2>WELCOME TO PSL</h2>
+    <p>Pakistan's Biggest Cricket League</p>
+    <button onclick="showMessage()">Explore PSL</button>
+</div>
+
+<section id="teams">
+    <h2>🏆 PSL TEAMS</h2>
+
+    <div class="teams">
+        <div class="team"><span>🐯</span>Lahore Qalandars</div>
+        <div class="team"><span>🦁</span>Karachi Kings</div>
+        <div class="team"><span>⭐</span>Islamabad United</div>
+        <div class="team"><span>🐺</span>Peshawar Zalmi</div>
+        <div class="team"><span>🦅</span>Multan Sultans</div>
+        <div class="team"><span>🐂</span>Quetta Gladiators</div>
+    </div>
+</section>
+
+<section id="matches">
+    <h2>📅 UPCOMING MATCHES</h2>
+
+    <div class="match">
+        <h3>Lahore Qalandars vs Karachi Kings</h3>
+        <p>Match Schedule: To Be Announced</p>
+    </div>
+
+    <div class="match">
+        <h3>Islamabad United vs Peshawar Zalmi</h3>
+        <p>Match Schedule: To Be Announced</p>
+    </div>
+</section>
+
+<section id="points">
+    <h2>📊 POINTS TABLE</h2>
+
+    <table>
+        <tr>
+            <th>Team</th>
+            <th>Played</th>
+            <th>Points</th>
+        </tr>
+        <tr><td>Lahore Qalandars</td><td>0</td><td>0</td></tr>
+        <tr><td>Karachi Kings</td><td>0</td><td>0</td></tr>
+        <tr><td>Islamabad United</td><td>0</td><td>0</td></tr>
+        <tr><td>Peshawar Zalmi</td><td>0</td><td>0</td></tr>
+        <tr><td>Multan Sultans</td><td>0</td><td>0</td></tr>
+        <tr><td>Quetta Gladiators</td><td>0</td><td>0</td></tr>
+    </table>
+</section>
+
+<footer>
+    <p>© 2026 Pakistan Super League Fan Website</p>
+    <p>Made with ❤️ for Cricket Fans</p>
+</footer>
+
+<script>
+function showMessage() {
+    alert("Welcome to Pakistan Super League!");
+}
+</script>
+
+</body>
+</html>
+     
